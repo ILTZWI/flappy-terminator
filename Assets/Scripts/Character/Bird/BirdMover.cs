@@ -23,7 +23,7 @@ public class BirdMover : MonoBehaviour
         _rigidbody2D = GetComponent<Rigidbody2D>();
 
         _minRotation = Quaternion.Euler(0.0f, 0.0f, _minRotationZ);
-        _maxRotation = Quaternion.Euler(0.0f, 0.0f, -_maxRotationZ);
+        _maxRotation = Quaternion.Euler(0.0f, 0.0f, _maxRotationZ);
     }
 
     private void Update()
